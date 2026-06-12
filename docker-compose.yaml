@@ -1,0 +1,13 @@
+name: Gestion
+services:
+  data: 
+    image: postgresql:18
+    container-name: db
+    port:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=user
+      - POSTGRES_DB=miniproj
+    volume:     
+      - pgdata:/var/lib/postgresql
